@@ -29,3 +29,17 @@ Order_ID	  Customer_Name	   Products
 
 
 
+Coverting into 1NF
+
+Order_ID    Customer_Name
+1           Rahul
+
+Product_id  Product_Name  Order_ID
+1           Laptop        101
+2           Mouse         101
+
+
+
+
+
+
